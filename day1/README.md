@@ -17,7 +17,7 @@ Accuracy = (Correct Predictions / Total Predictions)
 Actual:    [1, 1, 1, 1, 0]
 Predicted: [1, 0, 0, 1, 1]
 
-Output: 80.00%
+Output: 40.00%
 
 ## What I learned
 - How classification accuracy works.
