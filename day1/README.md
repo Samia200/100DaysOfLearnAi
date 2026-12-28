@@ -26,4 +26,4 @@ Output: 40.00%
 
 ## How to run
 
-python main.py
+python3 main.py
