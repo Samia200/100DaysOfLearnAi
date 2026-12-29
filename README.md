@@ -84,8 +84,8 @@ Exploring text processing, similarity, recommendation systems, prediction confid
 
 | Day | Project | Status |
 |---|---|---|
-| 001 | Accuracy Calculator | ⬜ |
-| 002 | Mean Calculator | ⬜ |
+| 001 | Accuracy Calculator |  done |
+| 002 | Mean Calculator | done  |
 | 003 | Median Calculator | ⬜ |
 | 004 | Missing Values Detector | ⬜ |
 | 005 | Unique Values Counter | ⬜ |
