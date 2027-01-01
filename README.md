@@ -86,9 +86,9 @@ Exploring text processing, similarity, recommendation systems, prediction confid
 |---|---|---|
 | 001 | Accuracy Calculator |  done |
 | 002 | Mean Calculator | done  |
-| 003 | Median Calculator | ⬜ |
-| 004 | Missing Values Detector | ⬜ |
-| 005 | Unique Values Counter | ⬜ |
+| 003 | Median Calculator | done |
+| 004 | Missing Values Detector | done |
+| 005 | Unique Values Counter | done |
 | 006 | Duplicate Data Detector | ⬜ |
 | 007 | Standard Deviation Calculator | ⬜ |
 | 008 | Minimum and Maximum Finder | ⬜ |
